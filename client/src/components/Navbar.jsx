@@ -11,31 +11,48 @@ export default function Navbar() {
     };
 
     return (
-        <nav className="fixed top-0 w-full bg-white/80 dark:bg-neutral-900/80 backdrop-blur border-b border-slate-200 dark:border-neutral-800 z-50">
-            <div className="container h-16 flex items-center justify-between">
+        <nav
+            className="fixed top-0 w-full z-50
+                       bg-white/80 dark:bg-neutral-900/80
+                       backdrop-blur border-b border-slate-200 dark:border-neutral-800
+                       animate-[fadeDown_0.6s_ease-out]"
+        >
+            <div className="container mx-auto h-16 flex items-center justify-between px-4">
+
                 {/* Logo */}
-                <h1 className="text-xl font-semibold text-slate-900 dark:text-white">
+                <h1 className="font-poppins text-xl font-semibold text-slate-900 dark:text-white">
                     Piyush <span className="text-blue-600">Dawkhare</span>
                 </h1>
 
                 {/* Links + Toggle */}
-                <div className="flex items-center gap-8 text-sm text-slate-600 dark:text-slate-300">
+                <div className="flex items-center gap-8 font-inter text-sm text-slate-600 dark:text-slate-300">
+
                     {["home", "about", "skills", "projects", "contact"].map(item => (
                         <Link
                             key={item}
                             to={item}
                             smooth
                             offset={-80}
-                            className="cursor-pointer hover:text-blue-600 transition"
+                            duration={500}
+                            spy
+                            activeClass="text-blue-600"
+                            className="relative cursor-pointer transition-colors
+                                       hover:text-blue-600
+                                       after:absolute after:left-1/2 after:-bottom-1
+                                       after:h-[2px] after:w-0 after:bg-blue-600
+                                       after:transition-all after:duration-300
+                                       hover:after:w-full hover:after:left-0"
                         >
                             {item.charAt(0).toUpperCase() + item.slice(1)}
                         </Link>
                     ))}
 
-                    {/* THEME TOGGLE */}
+                    {/* Theme Toggle */}
                     <button
                         onClick={toggleTheme}
-                        className="p-2 rounded-full hover:bg-slate-200 dark:hover:bg-neutral-800 transition"
+                        className="p-2 rounded-full
+                                   hover:bg-slate-200 dark:hover:bg-neutral-800
+                                   transition transform hover:rotate-12"
                         aria-label="Toggle theme"
                     >
                         {theme === "dark" ? (
@@ -46,6 +63,20 @@ export default function Navbar() {
                     </button>
                 </div>
             </div>
+
+            {/* Animation Keyframes */}
+            <style jsx>{`
+                @keyframes fadeDown {
+                    from {
+                        opacity: 0;
+                        transform: translateY(-12px);
+                    }
+                    to {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+            `}</style>
         </nav>
     );
 }
