@@ -12,35 +12,42 @@ export default function Experience() {
             company: "Freelance",
             year: "2025",
             description:
-                "Developed full-stack web applications using MongoDB, Express, React, and Node.js with focus on performance and clean architecture."
+                "Developed full-stack web applications using MongoDB, Express, React, and Node.js with a strong focus on performance and clean architecture."
         }
     ];
 
     return (
-        <section id="experience" className="py-32">
-            <div className="container">
+        <section
+            id="experience"
+            className="py-32 bg-slate-50 dark:bg-neutral-900"
+        >
+            <div className="container mx-auto px-4">
+
                 {/* Heading */}
-                <h2 className="text-4xl font-bold text-center mb-20">
+                <h2 className="font-poppins text-4xl md:text-5xl font-semibold text-center mb-20 text-slate-900 dark:text-white">
                     My <span className="text-blue-600">Experience</span>
                 </h2>
 
                 {/* Timeline */}
-                <div className="relative border-l-2 border-slate-300 ml-4">
+                <div className="relative border-l border-slate-300 dark:border-neutral-600 max-w-3xl mx-auto">
                     {data.map((item, index) => (
-                        <div key={index} className="mb-16 ml-8 relative">
+                        <div
+                            key={index}
+                            className="mb-16 ml-8 relative"
+                        >
                             {/* Dot */}
-                            <span className="absolute -left-[34px] top-1 w-4 h-4 bg-blue-600 rounded-full"></span>
+                            <span className="absolute -left-[34px] top-1.5 w-4 h-4 bg-blue-600 rounded-full ring-4 ring-blue-600/20"></span>
 
                             {/* Content */}
-                            <h3 className="text-xl font-semibold mb-1">
+                            <h3 className="font-poppins text-xl font-medium text-slate-900 dark:text-white mb-1">
                                 {item.role}
                             </h3>
 
-                            <p className="text-sm text-slate-500 mb-3">
+                            <p className="font-inter text-sm text-slate-500 dark:text-slate-400 mb-3">
                                 {item.company} • {item.year}
                             </p>
 
-                            <p className="text-slate-600 max-w-xl">
+                            <p className="font-inter text-slate-600 dark:text-slate-400 leading-relaxed">
                                 {item.description}
                             </p>
                         </div>

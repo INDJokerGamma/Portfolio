@@ -30,7 +30,7 @@ export default function Contact() {
 
                             <li className="flex items-center gap-4">
                                 <Linkedin className="text-blue-600" size={20} />
-                                <span>linkedin.com/in/piyush</span>
+                                <span>https://www.linkedin.com/in/piyush-dawkhare/</span>
                             </li>
 
                             <li className="flex items-center gap-4">

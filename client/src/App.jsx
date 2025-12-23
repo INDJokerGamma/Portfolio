@@ -7,6 +7,8 @@ import Footer from "./components/Footer";
 import About from "./components/About";
 import Experience from "./components/Experience";
 import Skills from "./components/Skills";
+import Certificates from "./components/Certificates";
+import Achievements from "./components/Achievements";
 
 export default function App() {
   return (
@@ -22,7 +24,8 @@ export default function App() {
       <Skills />
       <Projects />
       <Experience/>
-      
+      <Certificates />
+      <Achievements />
       <Contact />
       <Footer />
     </>

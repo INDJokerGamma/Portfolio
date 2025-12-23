@@ -12,6 +12,17 @@ export default function About() {
 
                 {/* Content */}
                 <div className="grid md:grid-cols-2 gap-16 items-center">
+                    {/* Right Image */}
+                    <div className="flex justify-center">
+                        <div className="bg-white dark:bg-neutral-800 p-4 rounded-2xl shadow-lg transition-colors">
+                            <img
+                                src="/profile.jpg"
+                                alt="Piyush Dawkhare"
+                                className="w-80 h-96 object-cover rounded-xl"
+                            />
+                        </div>
+                    </div>
+                    
                     {/* Left Content */}
                     <div>
                         <h3 className="text-2xl md:text-3xl font-semibold mb-6 leading-snug text-slate-800 dark:text-slate-100">
@@ -20,14 +31,14 @@ export default function About() {
                         </h3>
 
                         <p className="text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
-                            🎓 I am currently in my 4th year of B.Tech (CSBS) at Medi-Caps
-                            University, Indore. With over{" "}
-                            <span className="font-semibold text-slate-800 dark:text-slate-200">
+                            🎓 I am currently in my 3<sup>rd</sup> year of B.Tech (CSE) at Walchand College of Engineering, Sangli , With over{" "}
+                            <span className="text-blue-600 font-semibold dark:text-slate-200">
                                 1.5+ years
                             </span>{" "}
                             of hands-on experience, I specialize in building fast,
                             responsive, and user-focused web applications using the{" "}
-                            <span className="font-semibold">MERN stack</span>.
+                            <span className="text-blue-600 font-semibold">MERN stack</span>.
+
                         </p>
 
                         <p className="text-slate-600 dark:text-slate-400 leading-relaxed mb-10">
@@ -53,17 +64,6 @@ export default function About() {
                             >
                                 Download CV
                             </a>
-                        </div>
-                    </div>
-
-                    {/* Right Image */}
-                    <div className="flex justify-center">
-                        <div className="bg-white dark:bg-neutral-800 p-4 rounded-2xl shadow-lg transition-colors">
-                            <img
-                                src="/profile.jpg"
-                                alt="Piyush Dawkhare"
-                                className="w-80 h-96 object-cover rounded-xl"
-                            />
                         </div>
                     </div>
                 </div>
